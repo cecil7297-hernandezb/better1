@@ -152,7 +152,7 @@ export default function NewCampaign() {
                       <Alert status="warning">
                         <AlertIcon />
                         <AlertDescription mr={2}>
-                          Please Connect Your Wallet to Create a Campaign
+                          Please Connect Your Wallet First to Create a Campaign
                         </AlertDescription>
                       </Alert>
                     </Stack>
